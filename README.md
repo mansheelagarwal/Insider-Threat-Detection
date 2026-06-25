@@ -1,5 +1,11 @@
 # Insider Threat Detection
 
+## What I did :
+
+1. Ranked confirmed insider attacks within the top 2% of anomalous users, with incidents identified at approximately the 1st percentile, using a Local Outlier Factor (LOF) pipeline.
+2. Detected insider threat behavior at anomaly scores as low as the 0.3rd percentile by modeling 30-day user activity sequences with an LSTM Autoencoder.
+3. Developed the complete end-to-end anomaly detection pipeline, including feature engineering, model training, anomaly scoring, and performance evaluation.
+
 This project explores various machine-learning based anomaly detection approaches to detect potential insider threats representing different scenario. 
 We explored using the Isolation Forest, LSTM Autoencoder, LOF, and GMM models. This readme will talk about the required steps needed for running the python notebooks. 
 
